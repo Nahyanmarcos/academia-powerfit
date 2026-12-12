@@ -31,4 +31,13 @@ Nahyan Marcos
 
 ## 📸 Capturas de tela
 
-*Adicionar imagens do projeto nesta seção futuramente.*
+## 📸 Capturas de tela
+
+### Página inicial
+![Página inicial](screenshots/home.png)
+
+### Planos e benefícios
+![Planos](screenshots/planos.png)
+
+### Painel cadastro
+![Cadastro](screenshots/cadastro.png)
