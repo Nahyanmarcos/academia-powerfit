@@ -13,7 +13,11 @@ Projeto de um site institucional para uma academia fictícia, desenvolvido para 
 - Benefícios e diferenciais.
 - Planos de matrícula.
 - Informações de contato.
-- Estrutura de páginas para login, cadastro e painel administrativo.
+- Estrutura de páginas para login e cadastro.
+
+## 📱 Responsividade
+
+O site foi desenvolvido com design responsivo, adaptando-se a diferentes tamanhos de tela e proporcionando uma boa experiência de navegação em computadores, tablets e celulares.
 
 ## 🛠️ Tecnologias utilizadas
 
